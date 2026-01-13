@@ -1,0 +1,28 @@
+{
+  "name": "DigitalVoice GREECE",
+  "type": "DMR",
+  "standalone": true,
+  "country": "Greece",
+  "description": "Independent stand-alone DMR server (not linked to any network)",
+
+  "server_ids": {
+    "local": 2021,
+    "public_private": 202202
+  },
+
+  "software": "ADN",
+  
+  "server": {
+    "address": "38.19.200.56",
+    "port": 62031,
+    "dashboard": "http://digital-voice.sv2snh.gr/"
+  },
+
+  "contact": {
+    "callsign": "SV2SNH",
+    "email": "sv2snh@gmail.com"
+  },
+
+  "network": "Independent",
+  "last_updated": "2026-01-13"
+}
